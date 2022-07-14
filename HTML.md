@@ -1,0 +1,5 @@
+HTML: Linguagem de Marcação de Hipertexto
+[Tutoriais para iniciantes](https://developer.mozilla.org/pt-BR/docs/Web/HTML#tutoriais_para_iniciantes)
+HTML (Linguagem de Marcação de HiperTexto) é o bloco de construção mais básico da web. Define o significado e a estrutura do conteúdo da web. Outras tecnologias além do HTML geralmente são usadas para descrever a aparência/apresentação ([CSS](https://developer.mozilla.org/pt-BR/docs/Web/CSS)) ou a funcionalidade/comportamento ([JavaScript](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript)) de uma página da web.
+
+"Hipertexto" refere-se aos links que conectam páginas da Web entre si, seja dentro de um único site ou entre sites. Links são um aspecto fundamental da web. Ao carregar conteúdo na Internet e vinculá-lo a páginas criadas por outras pessoas, você se torna um participante ativo na world wide web.
